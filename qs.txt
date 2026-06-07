@@ -1,0 +1,62 @@
+
+1. What is HTML?
+html is hypertext markup language used to strucutre webdesign
+
+
+2. What is the difference between HTML and HTML5?
+html5 is new version with new tags like audio,iframes
+
+3. What are semantic tags in HTML?
+semantic tags descirbe meaning like header, nav, main ,etc
+
+4. What is the difference between <div> and <span>?
+div is block element which takes whole width but span  is inline element 
+
+5. What is the difference between id and class?
+id is for unquie element can be used only for one element class is form multiple element
+
+6. What are block-level and inline elements?
+block level elements are taking 100% width like heading tags h1 h2 , and inline element takes required space not full width
+
+7. What is the purpose of the alt attribute?
+this is for when img is not loaded or eror then alt provide description  of img
+
+8. What are meta tags?
+meta tags provide metadata
+
+9. What is CSS?
+css is cascading stylesheet used for styling webdesign
+
+10. What are the different ways to apply CSS?
+inline css, external file , style tags
+
+11. Explain the CSS Box Model.
+it content margin, border,padding, content
+
+12. What is the difference between Margin and Padding?
+maring is outerside space and padding is inner space betweeen content
+
+13. What is CSS Specificity?
+CSS Specificity is the rule that determines which CSS style is applied when multiple styles target the same element.
+
+14. What is the difference between display: none and visibility: hidden?
+display none remove that element visibility hidden remove  element but not its space
+
+15. What is the difference between Relative, Absolute, Fixed, and Sticky positioning?
+relative positions an element relative to its normal position. absolute positions an element relative to its nearest positioned ancestor. fixed positions an fixed during scrolling. sticky behaves like relative positioning until a specified scroll position is reached, then it sticks to that position.
+
+
+16. What is Flexbox?
+Flexbox (Flexible Box Layout) is a CSS layout model used for arranging elements
+
+17. What is CSS Grid?
+CSS Grid is a CSS layout system used to create two-dimensional layouts (rows and columns) on a webpage.
+
+18. What is the difference between Flexbox and Grid?
+flexbox is a one-dimensional layout system used to arrange items in a row or column, while CSS Grid is a two-dimensional layout system used to arrange items  .
+
+19. What is Responsive Web Design?
+Responsive Web Design (RWD) is a technique used to make websites look good on all devices such as desktops, mobile and tabelt .
+
+20. What are Media Queries?
+Media Queries are CSS rules used to apply different styles

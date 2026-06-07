@@ -1,0 +1,323 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+body,html{
+    width:100%;
+    min-height :100%;
+    /* background-color: rgb(2, 2, 2); */
+}
+
+main{
+    width:100%;
+}
+
+.navbar{
+    width:100%;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    height:120px;
+    /* background-color: aquamarine; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:90px;
+    z-index: 1000;
+    background-color: rgba(255, 255, 255, 0.405);
+    backdrop-filter:blur(10px);
+}
+
+.navbar ul {
+    display: flex;
+    align-items:center;
+    justify-content: center;
+    gap:50px;
+}
+
+.navbar ul li{
+    list-style-type: none;
+    padding:20px;
+}
+
+#span{
+    color:#b8860b;
+}
+
+.logo h1{
+    font-size:1.5rem;
+}
+
+.navbtn{
+    padding:20px 40px;
+    outline:none;
+    border:none;
+    background-color: transparent;
+    border: 1px solid black;
+
+}
+
+.navbtn:hover{
+    background-color: black;
+    color:white;
+}
+
+.menu{
+    display: none;
+}
+
+.herosection{
+    width:100%;
+    min-height:calc(100vh - 120px);
+    display: flex;
+}
+
+.left{
+    width:50%;
+    min-height:100%;
+    padding:20px;
+    background-color: white;
+}
+
+.text{
+    font-size: 1.1rem;
+    color: rgb(112, 111, 111);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+#para{
+    font-size: 1.3rem;
+}
+
+.right{
+    position: absolute;
+    top:0;
+    right:0;
+    bottom:0;
+    z-index: -100;
+    width:52%;
+}
+.right img{
+    width:100%;
+    height:100%;
+    object-fit: fill;
+    object-position: center;
+}
+
+.left{
+    padding:20px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap:20px;
+    flex-direction: column;
+}
+
+#btn{
+    background-color: black;
+    color:white;
+    padding:20px 50px;
+}
+
+
+#mainh1{
+    font-size: 3.5rem;
+    font-weight: 100;
+
+}
+
+#art{
+    color:#b8860b;
+    font-style: italic;
+}
+
+.box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:50px;
+}
+
+#our{
+    font-size: 1.1rem;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.line{
+    width:100px;
+    /* border: 1px solid red; */
+    /* background-color: red; */
+    height:700px;
+    background-color: rgb(255, 255, 255);
+    rotate: 9deg;
+    position: absolute;
+    left:45%;
+    top:-10%;
+    z-index: -1;
+}
+
+.minbox{
+    padding:30px;
+    background-color: white;
+    position: absolute;
+    left:55%;
+    top:70%;
+    z-index: 10000;
+}
+
+.minbox h1{
+    font-size: 1.3rem;
+}
+
+.minbox p{
+    color:#B8860B;
+}
+
+.container .heading{
+    width:100%;
+    height: auto;
+    padding:100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.gallery{
+    display: grid;
+    padding:30px;
+    gap:30px;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-areas: "img1 img2 img3 "
+                        "img1 img4 img5";
+
+}
+
+.img1{
+    grid-area: img1;
+}
+
+.img2{
+    grid-area: img2;
+}
+
+.img3{
+    grid-area: img3;
+}
+
+.img4{
+    grid-area: img4;
+}
+
+.img5{
+    grid-area: img5;
+}
+
+.gallery img{
+    width:100%;
+    height: 100%;
+    /* aspect-ratio: 1/1; */
+    object-fit: fill;
+    object-position: center;
+}
+
+.golden{
+    width:100%;
+    min-height:100%;
+    background-color: #1c1c1c;
+    display: flex;
+    color:white;
+}
+
+
+
+.golden .goldright img{
+    width:100%;
+    height:100%;
+    object-fit: contain;
+}
+   
+.exploreSection{
+    width:100%;
+    height:auto;
+    padding-top: 100px;
+    padding-bottom: 100px;
+     display: flex;
+     background-color: #f7f3ed;
+    /* background-color: red; */
+}
+
+.eximg{
+    width:57%;
+    height:100%;
+    padding:20px 0px;
+}
+
+.eximg img{
+    width: 100%;
+    aspect-ratio: 1/1;
+    object-fit: contain;
+}
+
+.content{
+    width:43%;
+    height:auto;
+    padding:50px;
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+}
+
+.content #p{
+    color: #b09680;
+    font-size: 1.4rem;
+}
+
+.content #h{
+    font-size: 3rem;
+    font-family:'Times New Roman', Times, serif;
+}
+
+.content #p2{
+    font-size: 1.2rem;
+    color:rgb(85, 85, 85)
+}
+
+.list{
+    display: flex;
+    justify-content: space-between;
+    padding:10px;
+}
+
+.list h3{
+    color: #a89380;
+    font-weight: bold;
+}
+
+.list p{
+    font-weight: bold;
+}
+
+.ulist{
+    padding-right:20px;
+}
+
+#price{
+    font-style: italic;
+    color:#b8860b
+}
+
+.contentbtn{
+    padding:20px;
+    width:300px;
+    background-color: black;
+    color: white;
+    font-weight: bold;
+}
+
+ 
+ 
+
+
+
+
